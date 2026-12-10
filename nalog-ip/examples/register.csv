@@ -1,0 +1,6 @@
+event_id,tax_date,kind,gross,vat
+terminal-sale-1,2026-02-05,sale,105000,5000
+owner-transfer,2026-02-12,excluded,30000,0
+direct-sale-1,2026-03-10,sale,52500,2500
+terminal-return-1,2026-03-20,refund,10500,500
+market-sale-1,2026-03-31,sale,31500,1500

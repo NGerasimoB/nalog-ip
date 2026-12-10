@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nalog IP"
+  short_description: "Сверка ФНС, банк, налоги и вычеты ИП"
+  default_prompt: "Используй $nalog-ip, чтобы проверить налоги ИП за выбранный период и назвать ближайшие действия."
